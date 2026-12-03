@@ -155,13 +155,13 @@ export default function OrganogramaPage() {
 
       {/* NÍVEL 0 - PRESIDÊNCIA */}
       <div className="flex justify-center mb-12">
-        <div className="bg-gradient-to-r from-[#8A2BE2] to-[#3D1C7A] p-4 rounded-xl text-[#0A0A0F] shadow-[0_0_20px_rgba(255,215,0,0.4)] border border-[#8A2BE2]/30 max-w-xs">
+        <div className="bg-gradient-to-r from-[#8A2BE2] to-[#3D1C7A] p-4 rounded-xl text-[#1A0A2E] shadow-[0_0_20px_rgba(255,215,0,0.4)] border border-[#8A2BE2]/30 max-w-xs">
           <div className="flex items-center gap-2 mb-1">
             <div className="w-2 h-2 rounded-full bg-[#B8860B]" />
-            <span className="text-xs font-bold uppercase tracking-wider text-[#0A0A0F]">NÍVEL 0 — PRESIDÊNCIA</span>
+            <span className="text-xs font-bold uppercase tracking-wider text-[#1A0A2E]">NÍVEL 0 — PRESIDÊNCIA</span>
           </div>
-          <h3 className="text-xl font-bold text-[#0A0A0F]">Kleber Siqueira</h3>
-          <p className="text-sm text-[#0A0A0F]/80 font-medium">Presidente — X Digital</p>
+          <h3 className="text-xl font-bold text-[#1A0A2E]">Kleber Siqueira</h3>
+          <p className="text-sm text-[#1A0A2E]/80 font-medium">Presidente — X Digital</p>
         </div>
       </div>
 
@@ -187,7 +187,7 @@ export default function OrganogramaPage() {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
             {CLEVELS.map((clevel) => (
-              <div key={clevel.name} className="bg-[#0A0A0F] p-3 rounded-lg border border-[#B8860B]/40 flex flex-col items-center gap-2 text-center">
+              <div key={clevel.name} className="bg-[#1A0A2E] p-3 rounded-lg border border-[#B8860B]/40 flex flex-col items-center gap-2 text-center">
                 <span className="text-xs font-bold text-[#8A2BE2] uppercase tracking-wider">{clevel.status === 'ready' ? 'Ativo' : 'Verificando'}</span>
                 <h4 className="text-sm font-bold text-white">{clevel.name}</h4>
                 <p className="text-xs text-[#94A3B8]/80">{clevel.role}</p>
@@ -200,7 +200,7 @@ export default function OrganogramaPage() {
       {/* NÍVEL 3 - SETORES COM HEAD */}
       <div className="mb-12">
         <div className="flex justify-center mb-6">
-          <div className="bg-[#1A1A2E] p-4 rounded-xl border border-[#1A1A2E]/50">
+          <div className="bg-[#1E0F35] p-4 rounded-xl border border-[#1E0F35]/50">
             <div className="flex items-center gap-2">
               <div className="w-2 h-2 rounded-full bg-[#8A2BE2]" />
               <span className="text-xs font-bold uppercase tracking-wider text-[#8A2BE2]">NÍVEL 3 — SETORES DO HUB</span>
@@ -209,7 +209,7 @@ export default function OrganogramaPage() {
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {SETORES.map((setor) => (
-            <div key={setor.name} className="bg-[#1A1A2E] p-4 rounded-xl border border-[#1A1A2E]/50 hover:border-[#8A2BE2]/30 transition-all">
+            <div key={setor.name} className="bg-[#1E0F35] p-4 rounded-xl border border-[#1E0F35]/50 hover:border-[#8A2BE2]/30 transition-all">
               <div className="flex items-center gap-2 mb-3">
                 <div className={`w-3 h-3 rounded-full`} style={{ backgroundColor: setor.color }} />
                 <h4 className="text-sm font-bold text-white">{setor.name}</h4>
@@ -218,7 +218,7 @@ export default function OrganogramaPage() {
               <p className="text-[10px] text-[#94A3B8]/50 mb-2">Responde a: {setor.headReportsTo}</p>
               <div className="space-y-1">
                 {setor.subsectors.map((sub) => (
-                  <div key={sub} className="bg-[#0A0A0F] px-3 py-1.5 rounded text-xs text-[#94A3B8]/80 flex items-center gap-2">
+                  <div key={sub} className="bg-[#1A0A2E] px-3 py-1.5 rounded text-xs text-[#94A3B8]/80 flex items-center gap-2">
                     <div className="w-1.5 h-1.5 rounded-full bg-[#D4A017]/40" />
                     {sub}
                   </div>
@@ -231,14 +231,14 @@ export default function OrganogramaPage() {
 
       {/* NÍVEL 4 - EMPRESAS DO ECOSISTEMA */}
       <div className="flex justify-center mb-12">
-        <div className="bg-[#1A1A2E] p-4 rounded-xl border border-[#1A1A2E]/50 max-w-3xl">
+        <div className="bg-[#1E0F35] p-4 rounded-xl border border-[#1E0F35]/50 max-w-3xl">
           <div className="flex items-center gap-2 mb-4">
             <div className="w-2 h-2 rounded-full bg-[#D4A017]" />
             <span className="text-xs font-bold uppercase tracking-wider text-[#D4A017]">NÍVEL 4 — EMPRESAS DO HUB</span>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-center">
             {EMPRESAS.map((empresa) => (
-              <div key={empresa.name} className="bg-[#0A0A0F] p-3 rounded-lg border border-[#1A1A2E]/30 flex flex-col gap-1">
+              <div key={empresa.name} className="bg-[#1A0A2E] p-3 rounded-lg border border-[#1E0F35]/30 flex flex-col gap-1">
                 <h5 className="text-sm font-bold text-white">{empresa.name}</h5>
                 <p className="text-xs text-[#94A3B8]/70">{empresa.role}</p>
               </div>
@@ -248,14 +248,14 @@ export default function OrganogramaPage() {
       </div>
 
       {/* NÍVEL 5 - AGENTES OPERACIONAIS */}
-      <div className="bg-[#1A1A2E] p-6 rounded-xl border border-[#1A1A2E]/50">
+      <div className="bg-[#1E0F35] p-6 rounded-xl border border-[#1E0F35]/50">
         <div className="flex items-center gap-2 mb-4">
           <div className="w-3 h-3 rounded-full bg-[#D4A017]" />
           <h3 className="text-lg font-bold text-white">NÍVEL 5 — Agentes Operacionais por Empresa</h3>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
           {AGENTES_OPERACIONAIS.map((agent) => (
-            <div key={agent.name} className="bg-[#0A0A0F] p-3 rounded-lg border border-[#1A1A2E]/30 text-center flex flex-col items-center gap-1">
+            <div key={agent.name} className="bg-[#1A0A2E] p-3 rounded-lg border border-[#1E0F35]/30 text-center flex flex-col items-center gap-1">
               <span className={`w-2 h-2 rounded-full ${agent.status === 'verifying' ? 'bg-[#3D1C7A]/50' : 'bg-[#10B981]/50'}`} />
               <span className={`text-xs font-bold ${agent.status === 'verifying' ? 'text-[#3D1C7A]' : 'text-[#10B981]'}`}>
                 {agent.status === 'verifying' ? 'Verificando' : 'Ativo'}
@@ -269,71 +269,71 @@ export default function OrganogramaPage() {
       </div>
 
       {/* LEGENDA */}
-      <div className="bg-[#1A1A2E] p-6 rounded-xl border border-[#1A1A2E]/50">
+      <div className="bg-[#1E0F35] p-6 rounded-xl border border-[#1E0F35]/50">
         <h2 className="text-lg font-bold text-white mb-6">Legenda de Níveis</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
-          <div className="flex items-center gap-2 p-2 bg-[#0A0A0F]/50 rounded">
+          <div className="flex items-center gap-2 p-2 bg-[#1A0A2E]/50 rounded">
             <div className="w-3 h-3 rounded-full bg-[#8A2BE2]" />
             <span className="text-sm text-[#8A2BE2] font-bold">Nível 0</span>
             <span className="text-sm text-[#94A3B8]">Presidente — Kleber Siqueira</span>
           </div>
-          <div className="flex items-center gap-2 p-2 bg-[#0A0A0F]/50 rounded">
+          <div className="flex items-center gap-2 p-2 bg-[#1A0A2E]/50 rounded">
             <div className="w-3 h-3 rounded-full bg-[#D4A017]" />
             <span className="text-sm text-[#D4A017] font-bold">Nível 1</span>
             <span className="text-sm text-[#94A3B8]">CEO de IA — Jobs</span>
           </div>
-          <div className="flex items-center gap-2 p-2 bg-[#0A0A0F]/50 rounded">
+          <div className="flex items-center gap-2 p-2 bg-[#1A0A2E]/50 rounded">
             <div className="w-3 h-3 rounded-full bg-[#B8860B]" />
             <span className="text-sm text-[#8A2BE2] font-bold">Nível 2</span>
             <span className="text-sm text-[#94A3B8]">9 C-Levels do Hub (Jobs coordena os 9)</span>
           </div>
-          <div className="flex items-center gap-2 p-2 bg-[#0A0A0F]/50 rounded">
+          <div className="flex items-center gap-2 p-2 bg-[#1A0A2E]/50 rounded">
             <div className="w-3 h-3 rounded-full bg-[#8A2BE2]" />
             <span className="text-sm text-[#8A2BE2] font-bold">Nível 3</span>
             <span className="text-sm text-[#94A3B8]">11 Setores com Head (Cada Head responde ao seu C-Level)</span>
           </div>
-          <div className="flex items-center gap-2 p-2 bg-[#0A0A0F]/50 rounded">
+          <div className="flex items-center gap-2 p-2 bg-[#1A0A2E]/50 rounded">
             <div className="w-3 h-3 rounded-full bg-[#D4A017]" />
             <span className="text-sm text-[#D4A017] font-bold">Nível 4</span>
             <span className="text-sm text-[#94A3B8]">Empresas (DevStore, TIExpress, Nexus, Neuraxis, Ilusion)</span>
           </div>
-          <div className="flex items-center gap-2 p-2 bg-[#0A0A0F]/50 rounded">
+          <div className="flex items-center gap-2 p-2 bg-[#1A0A2E]/50 rounded">
             <div className="w-3 h-3 rounded-full bg-[#10B981]" />
             <span className="text-sm text-[#10B981] font-bold">Nível 5</span>
             <span className="text-sm text-[#94A3B8]">Agentes Operacionais por empresa</span>
           </div>
         </div>
-        <div className="mt-4 p-4 bg-[#1A1A2E]/50 border border-[#1A1A2E]/30 rounded-lg">
+        <div className="mt-4 p-4 bg-[#1E0F35]/50 border border-[#1E0F35]/30 rounded-lg">
           <h3 className="text-sm font-bold text-[#D4A017] mb-2">9 C-Levels do Hub (Nível 2)</h3>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
-            <div className="bg-[#0A0A0F] p-2 rounded border border-[#1A1A2E]/30">
+            <div className="bg-[#1A0A2E] p-2 rounded border border-[#1E0F35]/30">
               <span className="text-[#8A2BE2]">Jobs</span> — CEO de IA
             </div>
-            <div className="bg-[#0A0A0F] p-2 rounded border border-[#1A1A2E]/30">
+            <div className="bg-[#1A0A2E] p-2 rounded border border-[#1E0F35]/30">
               <span className="text-[#8A2BE2]">Warren</span> — CFO — Financeiro
             </div>
-            <div className="bg-[#0A0A0F] p-2 rounded border border-[#1A1A2E]/30">
+            <div className="bg-[#1A0A2E] p-2 rounded border border-[#1E0F35]/30">
               <span className="text-[#8A2BE2]">Galvin</span> — Processos / PMO
             </div>
-            <div className="bg-[#0A0A0F] p-2 rounded border border-[#1A1A2E]/30">
+            <div className="bg-[#1A0A2E] p-2 rounded border border-[#1E0F35]/30">
               <span className="text-[#8A2BE2]">Martinez</span> — CLO — Jurídico / Compliance
             </div>
-            <div className="bg-[#0A0A0F] p-2 rounded border border-[#1A1A2E]/30">
+            <div className="bg-[#1A0A2E] p-2 rounded border border-[#1E0F35]/30">
               <span className="text-[#8A2BE2]">Jeff</span> — COO — Operações
             </div>
-            <div className="bg-[#0A0A0F] p-2 rounded border border-[#1A1A2E]/30">
+            <div className="bg-[#1A0A2E] p-2 rounded border border-[#1E0F35]/30">
               <span className="text-[#8A2BE2]">Belfort</span> — CCO — Comercial
             </div>
-            <div className="bg-[#0A0A0F] p-2 rounded border border-[#1A1A2E]/30">
+            <div className="bg-[#1A0A2E] p-2 rounded border border-[#1E0F35]/30">
               <span className="text-[#8A2BE2]">Blackmore</span> — Diretor CS — Customer Success
             </div>
-            <div className="bg-[#0A0A0F] p-2 rounded border border-[#1A1A2E]/30">
+            <div className="bg-[#1A0A2E] p-2 rounded border border-[#1E0F35]/30">
               <span className="text-[#8A2BE2]">Grabiner</span> — CHRO — RH / Pessoas
             </div>
-            <div className="bg-[#0A0A0F] p-2 rounded border border-[#1A1A2E]/30">
+            <div className="bg-[#1A0A2E] p-2 rounded border border-[#1E0F35]/30">
               <span className="text-[#8A2BE2]">Wojcicki</span> — CMO — Marketing
             </div>
-            <div className="bg-[#0A0A0F] p-2 rounded border border-[#1A1A2E]/30">
+            <div className="bg-[#1A0A2E] p-2 rounded border border-[#1E0F35]/30">
               <span className="text-[#8A2BE2]">Musk</span> — CTO — Engenharia
             </div>
           </div>

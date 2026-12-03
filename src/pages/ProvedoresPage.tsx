@@ -55,7 +55,7 @@ export default function ProvedoresPage() {
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
         {providers.map((provider) => (
-          <div key={provider.name} className="bg-[#1A1A2E] p-6 rounded-xl border border-[#1A1A2E]/50 hover:border-[#D4A017]/40 transition-all">
+          <div key={provider.name} className="bg-[#1E0F35] p-6 rounded-xl border border-[#1E0F35]/50 hover:border-[#D4A017]/40 transition-all">
             <div className="flex items-start justify-between mb-4">
               <div className="flex items-center gap-2">
                 <div className={`w-10 h-10 rounded-xl bg-[${provider.color.replace('text-','')}]/10 flex items-center justify-center text-[${provider.color}]`}>
@@ -72,19 +72,19 @@ export default function ProvedoresPage() {
             </div>
 
             <div className="space-y-3 mb-4">
-              <div className="flex justify-between items-center py-1.5 border-b border-[#1A1A2E]/30 last:border-0">
+              <div className="flex justify-between items-center py-1.5 border-b border-[#1E0F35]/30 last:border-0">
                 <span className="text-sm text-[#94A3B8]">Modelo</span>
                 <span className="text-sm font-mono text-white">{provider.model}</span>
               </div>
-              <div className="flex justify-between items-center py-1.5 border-b border-[#1A1A2E]/30 last:border-0">
+              <div className="flex justify-between items-center py-1.5 border-b border-[#1E0F35]/30 last:border-0">
                 <span className="text-sm text-[#94A3B8]">Endpoint</span>
                 <span className="text-sm font-mono text-[#94A3B8]">{provider.endpoint}</span>
               </div>
-              <div className="flex justify-between items-center py-1.5 border-b border-[#1A1A2E]/30 last:border-0">
+              <div className="flex justify-between items-center py-1.5 border-b border-[#1E0F35]/30 last:border-0">
                 <span className="text-sm text-[#94A3B8]">Função</span>
                 <span className="text-sm text-white">{provider.role}</span>
               </div>
-              <div className="flex justify-between items-center py-1.5 border-b border-[#1A1A2E]/30 last:border-0">
+              <div className="flex justify-between items-center py-1.5 border-b border-[#1E0F35]/30 last:border-0">
                 <span className="text-sm text-[#94A3B8]">Custo</span>
                 <span className="text-sm font-mono text-white">{provider.cost}</span>
               </div>
@@ -97,12 +97,12 @@ export default function ProvedoresPage() {
         ))}
       </div>
 
-      <div className="bg-[#1A1A2E] p-6 rounded-xl border border-[#1A1A2E]/50">
+      <div className="bg-[#1E0F35] p-6 rounded-xl border border-[#1E0F35]/50">
         <h2 className="text-lg font-bold text-white mb-6">Catálogo de Modelos Disponíveis</h2>
         <div className="overflow-x-auto">
           <table className="w-full text-left border-collapse">
             <thead>
-              <tr className="border-b border-[#1A1A2E]/30">
+              <tr className="border-b border-[#1E0F35]/30">
                 <th className="pb-3 text-xs text-[#94A3B8]/60 uppercase font-bold">Modelo</th>
                 <th className="pb-3 text-xs text-[#94A3B8]/60 uppercase font-bold">Provedor</th>
                 <th className="pb-3 text-xs text-[#94A3B8]/60 uppercase font-bold">Tipo</th>
@@ -112,7 +112,7 @@ export default function ProvedoresPage() {
             </thead>
             <tbody>
               {models.map((model) => (
-                <tr key={model.name} className="border-b border-[#1A1A2E]/20 hover:bg-[#0A0A0F]/30 transition-all">
+                <tr key={model.name} className="border-b border-[#1E0F35]/20 hover:bg-[#1A0A2E]/30 transition-all">
                   <td className="py-3 text-sm font-mono text-white">{model.name}</td>
                   <td className="py-3 text-sm text-[#94A3B8]">{model.provider}</td>
                   <td className="py-3 text-sm text-[#94A3B8]">{model.type}</td>
@@ -130,7 +130,7 @@ export default function ProvedoresPage() {
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <div className="bg-[#1A1A2E] p-6 rounded-xl border border-[#1A1A2E]/50">
+        <div className="bg-[#1E0F35] p-6 rounded-xl border border-[#1E0F35]/50">
           <div className="flex items-center gap-3 mb-4">
             <div className="w-10 h-10 rounded-xl bg-[#D4A017]/10 flex items-center justify-center text-[#D4A017]">
               <Terminal className="w-5 h-5" />
@@ -140,7 +140,7 @@ export default function ProvedoresPage() {
               <p className="text-xs text-[#94A3B8]/70">config.yaml do Hermes</p>
             </div>
           </div>
-          <div className="bg-[#0A0A0F] p-4 rounded-lg border border-[#1A1A2E]/30 overflow-x-auto">
+          <div className="bg-[#1A0A2E] p-4 rounded-lg border border-[#1E0F35]/30 overflow-x-auto">
             <pre className="text-xs text-[#C0C0C0]/70 overflow-x-auto">
 {`model:
   provider: openrouter
@@ -157,7 +157,7 @@ fallback_providers:
           </div>
         </div>
 
-        <div className="bg-[#1A1A2E] p-6 rounded-xl border border-[#1A1A2E]/50">
+        <div className="bg-[#1E0F35] p-6 rounded-xl border border-[#1E0F35]/50">
           <div className="flex items-center gap-3 mb-4">
             <div className="w-10 h-10 rounded-xl bg-[#3D1C7A]/10 flex items-center justify-center text-[#3D1C7A]">
               <ShieldCheck className="w-5 h-5" />
@@ -168,11 +168,11 @@ fallback_providers:
             </div>
           </div>
           <div className="space-y-3">
-            <div className="flex items-center justify-between py-2 border-b border-[#1A1A2E]/30 last:border-0">
+            <div className="flex items-center justify-between py-2 border-b border-[#1E0F35]/30 last:border-0">
               <span className="text-sm text-[#94A3B8]">GITHUB_TOKEN</span>
               <span className="text-xs font-mono text-[#94A3B8]">Configurado (escopo: repo)</span>
             </div>
-            <div className="flex items-center justify-between py-2 border-b border-[#1A1A2E]/30 last:border-0">
+            <div className="flex items-center justify-between py-2 border-b border-[#1E0F35]/30 last:border-0">
               <span className="text-sm text-[#94A3B8]">Hostinger API</span>
               <span className="text-xs font-mono text-[#94A3B8]">Configurado</span>
             </div>

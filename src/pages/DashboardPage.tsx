@@ -19,7 +19,7 @@ export default function DashboardPage() {
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {stats.map((stat) => (
-          <div key={stat.label} className="bg-[#1A1A2E] p-6 rounded-xl border border-[#1A1A2E]/50 hover:border-[#D4A017]/40 transition-all">
+          <div key={stat.label} className="bg-[#1E0F35] p-6 rounded-xl border border-[#1E0F35]/50 hover:border-[#D4A017]/40 transition-all">
             <div className="flex items-center justify-between mb-4">
               <div className="w-10 h-10 rounded-xl bg-[#D4A017]/10 flex items-center justify-center text-[#D4A017]">
                 <stat.icon className="w-5 h-5" />
@@ -44,11 +44,11 @@ export default function DashboardPage() {
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-        <div className="bg-[#1A1A2E] p-6 rounded-xl border border-[#1A1A2E]/50">
+        <div className="bg-[#1E0F35] p-6 rounded-xl border border-[#1E0F35]/50">
           <h2 className="text-lg font-bold text-white mb-6">Status do Sistema</h2>
           <div className="space-y-4">
             {['Uptime', 'Load Average', 'Versão Node', 'Versão Python', 'Usuário Hermes'].map((item, i) => (
-              <div key={item} className="flex justify-between items-center py-2 border-b border-[#1A1A2E]/30 last:border-0">
+              <div key={item} className="flex justify-between items-center py-2 border-b border-[#1E0F35]/30 last:border-0">
                 <span className="text-sm text-[#94A3B8]">{item}</span>
                 <span className="text-sm font-mono text-white">{['6 dias 17h', '0.81, 0.80, 0.77', 'v26.12.1', '3.14.9', 'hermes (uid 10000)'][i]}</span>
               </div>
@@ -56,7 +56,7 @@ export default function DashboardPage() {
           </div>
         </div>
 
-        <div className="bg-[#1A1A2E] p-6 rounded-xl border border-[#1A1A2E]/50">
+        <div className="bg-[#1E0F35] p-6 rounded-xl border border-[#1E0F35]/50">
           <h2 className="text-lg font-bold text-white mb-6">Infraestrutura Docker</h2>
           <div className="space-y-4">
             {[
@@ -65,7 +65,7 @@ export default function DashboardPage() {
               { label: 'Traefik', value: 'Ativo — HTTPS/Let\'s Encrypt', color: 'text-[#10B981]' },
               { label: 'Paperclip', value: 'xdigital-paperclip — rodando', color: 'text-[#10B981]' },
             ].map((item) => (
-              <div key={item.label} className="flex justify-between items-center py-2 border-b border-[#1A1A2E]/30 last:border-0">
+              <div key={item.label} className="flex justify-between items-center py-2 border-b border-[#1E0F35]/30 last:border-0">
                 <span className="text-sm text-[#94A3B8]">{item.label}</span>
                 <span className={`text-sm font-mono ${item.color}`}>{item.value}</span>
               </div>
@@ -73,7 +73,7 @@ export default function DashboardPage() {
           </div>
         </div>
 
-        <div className="bg-[#1A1A2E] p-6 rounded-xl border border-[#1A1A2E]/50">
+        <div className="bg-[#1E0F35] p-6 rounded-xl border border-[#1E0F35]/50">
           <h2 className="text-lg font-bold text-white mb-6">Serviços X Digital</h2>
           <div className="space-y-4">
             {[
@@ -84,7 +84,7 @@ export default function DashboardPage() {
               { label: 'Outline', status: 'Online', port: 'docs.xdigital.cloud' },
               { label: 'Authelia', status: 'Online', port: 'id.xdigital.cloud' },
             ].map((item) => (
-              <div key={item.label} className="flex justify-between items-center py-2 border-b border-[#1A1A2E]/30 last:border-0">
+              <div key={item.label} className="flex justify-between items-center py-2 border-b border-[#1E0F35]/30 last:border-0">
                 <span className="text-sm text-[#94A3B8]">{item.label}</span>
                 <div className="flex items-center gap-2">
                   <span className="w-2 h-2 rounded-full bg-[#10B981]" />
@@ -96,12 +96,12 @@ export default function DashboardPage() {
         </div>
       </div>
 
-      <div className="bg-[#1A1A2E] p-6 rounded-xl border border-[#1A1A2E]/50">
+      <div className="bg-[#1E0F35] p-6 rounded-xl border border-[#1E0F35]/50">
         <h2 className="text-lg font-bold text-white mb-6">Métricas em Tempo Real</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="bg-[#1A1A2E]/50 p-4 rounded-lg border border-[#D4A017]/30 overflow-hidden">
+          <div className="bg-[#1E0F35]/50 p-4 rounded-lg border border-[#D4A017]/30 overflow-hidden">
             <p className="text-xs text-[#94A3B8]/60 uppercase mb-2">Uso de Memória</p>
-            <div className="w-full bg-[#1A1A2E] h-4 rounded-full border border-[#D4A017]/30 overflow-hidden">
+            <div className="w-full bg-[#1E0F35] h-4 rounded-full border border-[#D4A017]/30 overflow-hidden">
               <div className="h-full bg-gradient-to-r from-[#D4A017] to-[#3D1C7A] w-[43%]" />
             </div>
             <div className="flex justify-between text-xs mt-1">
@@ -109,9 +109,9 @@ export default function DashboardPage() {
               <span className="text-white">15 GB total</span>
             </div>
           </div>
-          <div className="bg-[#1A1A2E]/50 p-4 rounded-lg border border-[#D4A017]/30 overflow-hidden">
+          <div className="bg-[#1E0F35]/50 p-4 rounded-lg border border-[#D4A017]/30 overflow-hidden">
             <p className="text-xs text-[#94A3B8]/60 uppercase mb-2">Uso de Disco</p>
-            <div className="w-full bg-[#1A1A2E] h-4 rounded-full border border-[#D4A017]/30 overflow-hidden">
+            <div className="w-full bg-[#1E0F35] h-4 rounded-full border border-[#D4A017]/30 overflow-hidden">
               <div className="h-full bg-gradient-to-r from-[#D4A017] to-[#3D1C7A] w-[43%]" />
             </div>
             <div className="flex justify-between text-xs mt-1">

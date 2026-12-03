@@ -33,11 +33,11 @@ export default function ProgramasPage() {
         <p className="text-[#94A3B8]/80">Software instalado no servidor 189.24.4.149 e containers Docker ativos</p>
       </div>
 
-      <div className="bg-[#1A1A2E] p-6 rounded-xl border border-[#1A1A2E]/50">
+      <div className="bg-[#1E0F35] p-6 rounded-xl border border-[#1E0F35]/50">
         <h2 className="text-lg font-bold text-white mb-6">Software Instalado no Sistema</h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           {programs.map((prog) => (
-            <div key={prog.name} className="bg-[#0A0A0F] p-4 rounded-lg border border-[#1A1A2E]/30">
+            <div key={prog.name} className="bg-[#1A0A2E] p-4 rounded-lg border border-[#1E0F35]/30">
               <div className="flex items-center gap-3 mb-2">
                 <div className={`w-8 h-8 rounded-lg ${prog.color.includes('#D4A017') ? 'bg-[#D4A017]' : prog.color.includes('#3D1C7A') ? 'bg-[#3D1C7A]' : 'bg-[#8A2BE2]'} flex items-center justify-center`}>
                   <prog.icon className="w-4 h-4" />
@@ -51,12 +51,12 @@ export default function ProgramasPage() {
         </div>
       </div>
 
-      <div className="bg-[#1A1A2E] p-6 rounded-xl border border-[#1A1A2E]/50">
+      <div className="bg-[#1E0F35] p-6 rounded-xl border border-[#1E0F35]/50">
         <h2 className="text-lg font-bold text-white mb-6">Containers Docker Ativos</h2>
         <div className="overflow-x-auto">
           <table className="w-full text-left border-collapse">
             <thead>
-              <tr className="border-b border-[#1A1A2E]/30">
+              <tr className="border-b border-[#1E0F35]/30">
                 <th className="pb-3 text-xs text-[#94A3B8]/60 uppercase font-bold">Container</th>
                 <th className="pb-3 text-xs text-[#94A3B8]/60 uppercase font-bold">Status</th>
                 <th className="pb-3 text-xs text-[#94A3B8]/60 uppercase font-bold">Portas</th>
@@ -64,7 +64,7 @@ export default function ProgramasPage() {
             </thead>
             <tbody>
               {containers.map((c) => (
-                <tr key={c.name} className="border-b border-[#1A1A2E]/20 hover:bg-[#0A0A0F]/30 transition-all">
+                <tr key={c.name} className="border-b border-[#1E0F35]/20 hover:bg-[#1A0A2E]/30 transition-all">
                   <td className="py-3 text-sm font-mono text-white">{c.name}</td>
                   <td className="py-3 text-sm">
                     <span className="flex items-center gap-1">
@@ -81,7 +81,7 @@ export default function ProgramasPage() {
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-        <div className="bg-[#1A1A2E] p-6 rounded-xl border border-[#1A1A2E]/50">
+        <div className="bg-[#1E0F35] p-6 rounded-xl border border-[#1E0F35]/50">
           <h3 className="text-lg font-bold text-white mb-4">Recursos do Sistema</h3>
           <div className="space-y-4">
             <div className="flex justify-between items-center py-2">
@@ -92,7 +92,7 @@ export default function ProgramasPage() {
               <span className="text-sm text-[#94A3B8]">Memória RAM</span>
               <span className="text-sm font-mono text-white">15 GB total</span>
             </div>
-            <div className="flex justify-between items-center py-2 border-t border-[#1A1A2E]/30 pt-4">
+            <div className="flex justify-between items-center py-2 border-t border-[#1E0F35]/30 pt-4">
               <span className="text-sm text-[#94A3B8]">Uso de memória</span>
               <span className="text-sm font-mono text-[#D4A017]">6.5 GB (43%)</span>
             </div>
@@ -111,18 +111,18 @@ export default function ProgramasPage() {
           </div>
         </div>
 
-        <div className="bg-[#1A1A2E] p-6 rounded-xl border border-[#1A1A2E]/50">
+        <div className="bg-[#1E0F35] p-6 rounded-xl border border-[#1E0F35]/50">
           <h3 className="text-lg font-bold text-white mb-4">Rede Docker</h3>
           <div className="space-y-3">
-            <div className="flex items-center justify-between py-2 border-b border-[#1A1A2E]/30 last:border-0">
+            <div className="flex items-center justify-between py-2 border-b border-[#1E0F35]/30 last:border-0">
               <span className="text-sm text-[#94A3B8]">Rede principal</span>
               <span className="text-sm font-mono text-white">x-digital</span>
             </div>
-            <div className="flex items-center justify-between py-2 border-b border-[#1A1A2E]/30 last:border-0">
+            <div className="flex items-center justify-between py-2 border-b border-[#1E0F35]/30 last:border-0">
               <span className="text-sm text-[#94A3B8]">Sub-rede</span>
               <span className="text-sm font-mono text-white">172.16.1.0/24</span>
             </div>
-            <div className="flex items-center justify-between py-2 border-b border-[#1A1A2E]/30 last:border-0">
+            <div className="flex items-center justify-between py-2 border-b border-[#1E0F35]/30 last:border-0">
               <span className="text-sm text-[#94A3B8]">Containers na rede</span>
               <span className="text-sm font-mono text-[#10B981]">27 ativos</span>
             </div>
@@ -133,18 +133,18 @@ export default function ProgramasPage() {
           </div>
         </div>
 
-        <div className="bg-[#1A1A2E] p-6 rounded-xl border border-[#1A1A2E]/50">
+        <div className="bg-[#1E0F35] p-6 rounded-xl border border-[#1E0F35]/50">
           <h3 className="text-lg font-bold text-white mb-4">Informações do Hermes</h3>
           <div className="space-y-3">
-            <div className="flex items-center justify-between py-2 border-b border-[#1A1A2E]/30 last:border-0">
+            <div className="flex items-center justify-between py-2 border-b border-[#1E0F35]/30 last:border-0">
               <span className="text-sm text-[#94A3B8]">Versão</span>
               <span className="text-sm font-mono text-white">v0.23.1</span>
             </div>
-            <div className="flex items-center justify-between py-2 border-b border-[#1A1A2E]/30 last:border-0">
+            <div className="flex items-center justify-between py-2 border-b border-[#1E0F35]/30 last:border-0">
               <span className="text-sm text-[#94A3B8]">Modelo default</span>
               <span className="text-sm font-mono text-white">Nemotron 3.5 Super VL</span>
             </div>
-            <div className="flex items-center justify-between py-2 border-b border-[#1A1A2E]/30 last:border-0">
+            <div className="flex items-center justify-between py-2 border-b border-[#1E0F35]/30 last:border-0">
               <span className="text-sm text-[#94A3B8]">Provider</span>
               <span className="text-sm font-mono text-white">NVIDIA / OpenRouter</span>
             </div>

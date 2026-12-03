@@ -25,7 +25,7 @@ export function Sidebar({ user }: { user: { name: string; role: string } }) {
   };
 
   return (
-    <aside className="w-72 bg-[#0A0A0F] text-white flex flex-col border-r border-[#1A1A2E] shrink-0">
+    <aside className="w-72 bg-[#1A0A2E] text-white flex flex-col border-r border-[#1E0F35] shrink-0">
       <div className="p-6 flex items-center gap-2">
         <div className="w-10 h-10 bg-[#D4A017] rounded-lg flex items-center justify-center shadow-[0_0_15px_rgba(95,158,160,0.4)]">
           <svg width="24" height="24" viewBox="0 0 143 23" fill="none">
@@ -56,7 +56,7 @@ export function Sidebar({ user }: { user: { name: string; role: string } }) {
               className={`w-full flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium transition-all ${
                 isActive
                   ? 'bg-[#D4A017]/20 text-[#D4A017] border border-[#D4A017]/50 shadow-[0_0_10px_rgba(95,158,160,0.2)]'
-                  : 'text-[#94A3B8]/80 hover:bg-[#1A1A2E]/50 hover:text-white'
+                  : 'text-[#94A3B8]/80 hover:bg-[#1E0F35]/50 hover:text-white'
               }`}
             >
               <Icon className="w-5 h-5" />
@@ -65,9 +65,9 @@ export function Sidebar({ user }: { user: { name: string; role: string } }) {
           );
         })}
       </nav>
-      <div className="p-4 border-t border-[#1A1A2E]">
-        <div className="flex items-center gap-3 px-4 py-3 rounded-xl bg-[#1A1A2E]/50 border border-[#1A1A2E]/30">
-          <div className="w-8 h-8 rounded-full bg-[#D4A017] flex items-center justify-center text-[#0A0A0F] text-xs font-bold">
+      <div className="p-4 border-t border-[#1E0F35]">
+        <div className="flex items-center gap-3 px-4 py-3 rounded-xl bg-[#1E0F35]/50 border border-[#1E0F35]/30">
+          <div className="w-8 h-8 rounded-full bg-[#D4A017] flex items-center justify-center text-[#1A0A2E] text-xs font-bold">
             {userName.charAt(0)}
           </div>
           <div>

@@ -26,8 +26,8 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="flex h-screen bg-[#0A0A0F] items-center justify-center">
-      <div className="w-full max-w-md p-8 bg-[#0F0F15] border border-[#1A1A2E] rounded-2xl shadow-2xl">
+    <div className="flex h-screen bg-[#1A0A2E] items-center justify-center">
+      <div className="w-full max-w-md p-8 bg-[#0F0F15] border border-[#1E0F35] rounded-2xl shadow-2xl">
         <div className="text-center mb-8">
           <div className="w-16 h-16 bg-[#D4A017] rounded-xl flex items-center justify-center mx-auto mb-4 shadow-[0_0_20px_rgba(95,158,160,0.4)]">
             <svg width="28" height="28" viewBox="0 0 143 23" fill="none">
@@ -56,7 +56,7 @@ export default function LoginPage() {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="seu@email.com"
-                className="w-full pl-10 pr-4 py-3 bg-[#0A0A0F] border border-[#1A1A2E]/50 rounded-xl text-white focus:outline-none focus:ring-2 focus:ring-[#D4A017]/50 focus:border-transparent transition-all placeholder-[#94A3B8]/40"
+                className="w-full pl-10 pr-4 py-3 bg-[#1A0A2E] border border-[#1E0F35]/50 rounded-xl text-white focus:outline-none focus:ring-2 focus:ring-[#D4A017]/50 focus:border-transparent transition-all placeholder-[#94A3B8]/40"
               />
             </div>
           </div>
@@ -70,7 +70,7 @@ export default function LoginPage() {
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="••••••••"
-                className="w-full pl-10 pr-4 py-3 bg-[#0A0A0F] border border-[#1A1A2E]/50 rounded-xl text-white focus:outline-none focus:ring-2 focus:ring-[#D4A017]/50 focus:border-transparent transition-all placeholder-[#94A3B8]/40"
+                className="w-full pl-10 pr-4 py-3 bg-[#1A0A2E] border border-[#1E0F35]/50 rounded-xl text-white focus:outline-none focus:ring-2 focus:ring-[#D4A017]/50 focus:border-transparent transition-all placeholder-[#94A3B8]/40"
               />
             </div>
           </div>
@@ -84,7 +84,7 @@ export default function LoginPage() {
           <button
             type="submit"
             disabled={loading}
-            className="w-full bg-[#D4A017] hover:bg-[#4e8a8c] disabled:opacity-50 text-[#0A0A0F] font-bold py-3 px-4 rounded-xl transition-colors flex items-center justify-center gap-2"
+            className="w-full bg-[#D4A017] hover:bg-[#4e8a8c] disabled:opacity-50 text-[#1A0A2E] font-bold py-3 px-4 rounded-xl transition-colors flex items-center justify-center gap-2"
           >
             {loading ? (
               <span className="flex items-center gap-2">
@@ -108,7 +108,7 @@ export default function LoginPage() {
             </a>
           </div>
 
-          <div className="mt-6 pt-6 border-t border-[#1A1A2E]/40 text-xs text-[#94A3B8] text-center">
+          <div className="mt-6 pt-6 border-t border-[#1E0F35]/40 text-xs text-[#94A3B8] text-center">
             Credenciais de demonstração:<br />
             corporacaoxdigital@gmail.com / Hermes@2879#
           </div>

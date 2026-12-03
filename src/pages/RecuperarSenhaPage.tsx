@@ -18,8 +18,8 @@ export default function RecuperarSenhaPage() {
   };
 
   return (
-    <div className="flex h-screen bg-[#0A0A0F] items-center justify-center">
-      <div className="w-full max-w-md p-8 bg-[#0F0F15] border border-[#1A1A2E] rounded-2xl shadow-2xl">
+    <div className="flex h-screen bg-[#1A0A2E] items-center justify-center">
+      <div className="w-full max-w-md p-8 bg-[#0F0F15] border border-[#1E0F35] rounded-2xl shadow-2xl">
         {!sent ? (
           <>
             <div className="flex items-center gap-2 mb-8">
@@ -46,7 +46,7 @@ export default function RecuperarSenhaPage() {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="seu@email.com"
-                    className="w-full pl-10 pr-4 py-3 bg-[#0A0A0F] border border-[#1A1A2E]/50 rounded-xl text-white focus:outline-none focus:ring-2 focus:ring-[#D4A017]/50 focus:border-transparent transition-all placeholder-[#94A3B8]/40"
+                    className="w-full pl-10 pr-4 py-3 bg-[#1A0A2E] border border-[#1E0F35]/50 rounded-xl text-white focus:outline-none focus:ring-2 focus:ring-[#D4A017]/50 focus:border-transparent transition-all placeholder-[#94A3B8]/40"
                     required
                   />
                 </div>
@@ -55,7 +55,7 @@ export default function RecuperarSenhaPage() {
               <button
                 type="submit"
                 disabled={loading}
-                className="w-full bg-[#D4A017] hover:bg-[#4e8a8c] disabled:opacity-50 text-[#0A0A0F] font-bold py-3 px-4 rounded-xl transition-colors"
+                className="w-full bg-[#D4A017] hover:bg-[#4e8a8c] disabled:opacity-50 text-[#1A0A2E] font-bold py-3 px-4 rounded-xl transition-colors"
               >
                 {loading ? 'Enviando...' : 'Enviar link de redefinição'}
               </button>
@@ -78,7 +78,7 @@ export default function RecuperarSenhaPage() {
             </div>
             <button
               onClick={() => navigate('/login')}
-              className="w-full bg-[#0A0A0F] border border-[#1A1A2E]/50 hover:border-[#D4A017]/50 text-[#D4A017] font-medium py-3 px-4 rounded-xl transition-colors"
+              className="w-full bg-[#1A0A2E] border border-[#1E0F35]/50 hover:border-[#D4A017]/50 text-[#D4A017] font-medium py-3 px-4 rounded-xl transition-colors"
             >
               Voltar para o login
             </button>

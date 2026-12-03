@@ -13,8 +13,8 @@ export default {
           accent: '#8A2BE2',     // Violeta neon (borda/anel)
           dark: '#B8860B',       // Dourado escuro (anel externo)
           light: '#C0C0C0',      // Prata (texto XDIGITAL)
-          bg: '#0A0A0F',         // Fundo preto profundo
-          card: '#1A1A2E',       // Cards escuros
+          bg: '#1A0A2E',         // Roxo escuro profundo (globo digital)
+          card: '#1E0F35',       // Cards roxos escuros
         },
       },
       fontFamily: {

@@ -21,11 +21,11 @@ function ProtectedLayout() {
   if (loading) return null;
   if (!isAuthenticated) return <Navigate to="/login" replace />;
   return (
-    <div className="flex h-screen bg-[#0A0A0F] text-white overflow-hidden">
+    <div className="flex h-screen bg-[#1A0A2E] text-white overflow-hidden">
       <Sidebar user={USER} />
       <div className="flex-1 flex flex-col overflow-hidden">
         <TopBar />
-        <main className="flex-1 overflow-y-auto p-6 bg-[#0A0A0F]">
+        <main className="flex-1 overflow-y-auto p-6 bg-[#1A0A2E]">
           <Outlet />
         </main>
       </div>

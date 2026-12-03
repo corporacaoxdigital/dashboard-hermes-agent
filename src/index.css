@@ -4,7 +4,7 @@
 
 @layer base {
   :root {
-    --background: 10 10 15;
+    --background: 26 10 46;
     --foreground: 255 255 255;
   }
 
@@ -23,7 +23,7 @@
 
 @layer components {
   .glass-panel {
-    background: rgba(26, 26, 46, 0.7);
+    background: rgba(30, 15, 53, 0.7);
     backdrop-filter: blur(12px);
     border: 1px solid hsl(95 50% 40% / 0.1);
   }
@@ -45,7 +45,7 @@
   }
 
   .xd-card {
-    background: hsl(220 15% 10%);
+    background: hsl(270 15% 10%);
     border: 1px solid hsl(95 50% 40% / 0.15);
     border-radius: 1rem;
     padding: 1.5rem;
