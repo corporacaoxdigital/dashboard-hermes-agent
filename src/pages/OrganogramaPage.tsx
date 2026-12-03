@@ -1,7 +1,7 @@
 const TIEXPRESS_AGENTS = [
-  { name: 'Roberto', role: 'Diretor TIExpress', status: 'verifying', company: 'TIExpress' },
-  { name: 'Patricia', role: 'Gerente Operações TIExpress', status: 'verifying', company: 'TIExpress' },
-  { name: 'Fernanda', role: 'Suporte N1 TIExpress', status: 'verifying', company: 'TIExpress' },
+  { name: 'Roberto', role: 'Agente Suporte Técnico', status: 'verifying', company: 'TIExpress' },
+  { name: 'Patricia', role: 'Agente Operações', status: 'verifying', company: 'TIExpress' },
+  { name: 'Fernanda', role: 'Agente Suporte N1', status: 'verifying', company: 'TIExpress' },
 ];
 
 const DEVSTORE_AGENTS = [
