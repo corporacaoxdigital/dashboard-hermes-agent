@@ -28,7 +28,8 @@ type CLevel = { name: string; role: string; status: string };
 type Agent = { name: string; role: string; status: string; company?: string };
 type Setor = {
   name: string;
-  head: string;
+  head: string;        // Head do setor (responde ao C-Level)
+  headReportsTo: string; // Nome do C-Level ao qual o head responde
   color: string;
   subsectors: string[];
 };
@@ -48,67 +49,78 @@ const CLEVELS: CLevel[] = [
 const SETORES: Setor[] = [
   {
     name: 'Administrativo',
-    head: 'Warren (CFO)',
+    head: 'Keynes',
+    headReportsTo: 'Warren',
     color: '#FFD700',
     subsectors: ['Contábil', 'RH', 'Financeiro', 'Compras', 'Suprimentos', 'Auditoria'],
   },
   {
     name: 'Engenharia',
-    head: 'Musk (CTO)',
+    head: 'Tesla',
+    headReportsTo: 'Musk',
     color: '#5F9EA0',
     subsectors: ['Projetos', 'Processos', 'Infraestrutura', 'DevOps', 'Arquitetura'],
   },
   {
     name: 'Qualidade & Testes',
-    head: 'Galvin (Processos / PMO)',
+    head: 'Shewhart',
+    headReportsTo: 'Galvin',
     color: '#FFD700',
     subsectors: ['Testes Automatizados', 'Testes Manuais', 'Garantia de Qualidade', 'Code Review', 'Cobertura de Código'],
   },
   {
     name: 'Segurança da Informação',
-    head: 'Martinez (CLO)',
+    head: 'Schneier',
+    headReportsTo: 'Martinez',
     color: '#00008B',
     subsectors: ['Cibersegurança', 'Proteção de Dados', 'Acessos', 'Auditoria de Segurança', 'Resposta a Incidentes'],
   },
   {
     name: 'Customer Success',
-    head: 'Blackmore (Diretor CS)',
+    head: 'AURA',
+    headReportsTo: 'Blackmore',
     color: '#D2691E',
     subsectors: ['Experiência do Usuário', 'Atendimento', 'Suporte ao Cliente', 'Retenção', 'Onboarding', 'CSAT'],
   },
   {
     name: 'Marketing & Comunicação',
-    head: 'Wojcicki (CMO)',
+    head: 'Ogilvy',
+    headReportsTo: 'Wojcicki',
     color: '#00008B',
     subsectors: ['Marketing Digital', 'Comunicação Institucional', 'Conteúdo', 'Growth', 'Branding', 'Performance'],
   },
   {
     name: 'Jurídico & Compliance',
-    head: 'Martinez (CLO)',
+    head: 'Rawls',
+    headReportsTo: 'Martinez',
     color: '#FFD700',
     subsectors: ['Legal', 'Compliance', 'LGPD', 'Contratos', 'Regulatório', 'Governança'],
   },
   {
     name: 'Estratégia',
-    head: 'Galvin (Processos / PMO)',
+    head: 'Porter',
+    headReportsTo: 'Galvin',
     color: '#5F9EA0',
     subsectors: ['Estratégia Corporativa', 'Planejamento', 'Melhoria Contínua', 'Lean', 'Projetos'],
   },
   {
     name: 'Operações',
-    head: 'Jeff (COO)',
+    head: 'Ohno',
+    headReportsTo: 'Jeff',
     color: '#D2691E',
     subsectors: ['Entregas', 'SLAs', 'Logística', 'Produção', 'Operações'],
   },
   {
     name: 'Comercial',
-    head: 'Belfort (CCO)',
+    head: 'Ziglar',
+    headReportsTo: 'Belfort',
     color: '#00008B',
     subsectors: ['Funil', 'Propostas', 'Follow-up', 'Vendas', 'CRM'],
   },
   {
     name: 'RH / Pessoas',
-    head: 'Grabiner (CHRO)',
+    head: 'Maslow',
+    headReportsTo: 'Grabiner',
     color: '#5F9EA0',
     subsectors: ['Rotinas internas', 'Treinamento', 'Recrutamento', 'Cultura'],
   },
@@ -202,7 +214,8 @@ export default function OrganogramaPage() {
                 <div className={`w-3 h-3 rounded-full`} style={{ backgroundColor: setor.color }} />
                 <h4 className="text-sm font-bold text-white">{setor.name}</h4>
               </div>
-              <p className="text-xs text-[#FFD700]/80 mb-3">Head: {setor.head}</p>
+              <p className="text-xs text-[#FFD700]/80 mb-1">Head: {setor.head}</p>
+              <p className="text-[10px] text-[#94A3B8]/50 mb-2">Responde a: {setor.headReportsTo}</p>
               <div className="space-y-1">
                 {setor.subsectors.map((sub) => (
                   <div key={sub} className="bg-[#0A0A0F] px-3 py-1.5 rounded text-xs text-[#94A3B8]/80 flex items-center gap-2">
@@ -277,7 +290,7 @@ export default function OrganogramaPage() {
           <div className="flex items-center gap-2 p-2 bg-[#0A0A0F]/50 rounded">
             <div className="w-3 h-3 rounded-full bg-[#FFD700]" />
             <span className="text-sm text-[#FFD700] font-bold">Nível 3</span>
-            <span className="text-sm text-[#94A3B8]">11 Setores com Head (Administrativo, Engenharia, Qualidade, Segurança, CS, Marketing, Jurídico, Estratégia, Operações, Comercial, RH/Pessoas)</span>
+            <span className="text-sm text-[#94A3B8]">11 Setores com Head (Cada Head responde ao seu C-Level)</span>
           </div>
           <div className="flex items-center gap-2 p-2 bg-[#0A0A0F]/50 rounded">
             <div className="w-3 h-3 rounded-full bg-[#5F9EA0]" />
