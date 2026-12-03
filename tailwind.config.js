@@ -8,11 +8,11 @@ export default {
     extend: {
       colors: {
         xd: {
-          primary: '#5F9EA0',    // Azul Teal (telhado do logo)
-          secondary: '#D2691E',  // Laranja (faixas/batentes)
-          accent: '#FFD700',     // Amarelo (janelas)
-          dark: '#00008B',       // Azul escuro (molduras)
-          light: '#D3D3D3',      // Cinza claro (paredes)
+          primary: '#D4A017',    // Dourado (letras XD)
+          secondary: '#3D1C7A',  // Púrpura escuro (globo digital)
+          accent: '#8A2BE2',     // Violeta neon (borda/anel)
+          dark: '#B8860B',       // Dourado escuro (anel externo)
+          light: '#C0C0C0',      // Prata (texto XDIGITAL)
           bg: '#0A0A0F',         // Fundo preto profundo
           card: '#1A1A2E',       // Cards escuros
         },

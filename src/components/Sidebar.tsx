@@ -27,7 +27,7 @@ export function Sidebar({ user }: { user: { name: string; role: string } }) {
   return (
     <aside className="w-72 bg-[#0A0A0F] text-white flex flex-col border-r border-[#1A1A2E] shrink-0">
       <div className="p-6 flex items-center gap-2">
-        <div className="w-10 h-10 bg-[#5F9EA0] rounded-lg flex items-center justify-center shadow-[0_0_15px_rgba(95,158,160,0.4)]">
+        <div className="w-10 h-10 bg-[#D4A017] rounded-lg flex items-center justify-center shadow-[0_0_15px_rgba(95,158,160,0.4)]">
           <svg width="24" height="24" viewBox="0 0 143 23" fill="none">
             <path d="M78.6784 18.6813H77.1077V16.2462H78.6784C79.6513 16.2462 80.6341 16.0037 81.2672 15.3298C81.9009 14.6559 82.14 13.6222 82.14 12.589C82.14 11.5559 81.9109 10.5222 81.2672 9.84884C80.6246 9.17496 79.6513 8.93245 78.6784 8.93245C77.7056 8.93245 76.7227 9.17496 76.0885 9.84884C75.4549 10.5227 75.2157 11.5559 75.2157 12.589V22.5899H72.4604V6.50684H75.2157V7.53106H75.7209C75.7756 7.46792 75.8304 7.41428 75.8857 7.36064C76.5752 6.73146 77.6307 6.50684 78.6684 6.50684C80.2944 6.50684 81.9193 6.91138 82.9849 8.03451C84.0499 9.15764 84.4265 10.8826 84.4265 12.5991C84.4265 14.3156 84.0404 16.0316 82.9849 17.1637C81.9288 18.2958 80.2944 18.6824 78.6784 18.6824V18.6813Z" fill="currentColor"/>
             <path d="M36.7486 6.93999H38.3188V9.37511H36.7486C35.7752 9.37511 34.7929 9.61762 34.1593 10.2915C33.5256 10.9654 33.287 11.9991 33.287 13.0323C33.287 14.0654 33.5167 15.0986 34.1593 15.7725C34.8019 16.4463 35.7752 16.6888 36.7486 16.6888C37.722 16.6888 38.7049 16.4463 39.3385 15.7725C39.9722 15.0986 40.2108 14.0654 40.2108 13.0323V3.02246H42.9655V19.115H40.2108V18.0908H39.7056C39.6503 18.1534 39.5955 18.2076 39.5402 18.2612C38.8513 18.8898 37.7952 19.115 36.7576 19.115C35.1321 19.115 33.5066 18.711 32.4416 17.5879C31.3766 16.4648 31 14.7393 31 13.0233C31 11.3073 31.3856 9.5908 32.4416 8.45873C33.5066 7.3356 35.1321 6.93999 36.7486 6.93999Z" fill="currentColor"/>
@@ -42,7 +42,7 @@ export function Sidebar({ user }: { user: { name: string; role: string } }) {
         </div>
         <div>
           <h1 className="text-xl font-bold text-white tracking-tight">X Digital</h1>
-          <p className="text-xs text-[#5F9EA0]/70 uppercase tracking-wider">Hermes Agent</p>
+          <p className="text-xs text-[#D4A017]/70 uppercase tracking-wider">Hermes Agent</p>
         </div>
       </div>
       <nav className="flex-1 px-4 space-y-0.5">
@@ -55,7 +55,7 @@ export function Sidebar({ user }: { user: { name: string; role: string } }) {
               onClick={() => handleNavClick(item.key)}
               className={`w-full flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium transition-all ${
                 isActive
-                  ? 'bg-[#5F9EA0]/20 text-[#5F9EA0] border border-[#5F9EA0]/50 shadow-[0_0_10px_rgba(95,158,160,0.2)]'
+                  ? 'bg-[#D4A017]/20 text-[#D4A017] border border-[#D4A017]/50 shadow-[0_0_10px_rgba(95,158,160,0.2)]'
                   : 'text-[#94A3B8]/80 hover:bg-[#1A1A2E]/50 hover:text-white'
               }`}
             >
@@ -67,16 +67,16 @@ export function Sidebar({ user }: { user: { name: string; role: string } }) {
       </nav>
       <div className="p-4 border-t border-[#1A1A2E]">
         <div className="flex items-center gap-3 px-4 py-3 rounded-xl bg-[#1A1A2E]/50 border border-[#1A1A2E]/30">
-          <div className="w-8 h-8 rounded-full bg-[#5F9EA0] flex items-center justify-center text-[#0A0A0F] text-xs font-bold">
+          <div className="w-8 h-8 rounded-full bg-[#D4A017] flex items-center justify-center text-[#0A0A0F] text-xs font-bold">
             {userName.charAt(0)}
           </div>
           <div>
             <p className="text-sm font-semibold text-white">{userName}</p>
-            <p className="text-xs text-[#5F9EA0]">{userRole}</p>
+            <p className="text-xs text-[#D4A017]">{userRole}</p>
           </div>
           <button
             onClick={() => logout()}
-            className="ml-auto p-2 text-[#94A3B8] hover:text-[#D2691E] transition-colors"
+            className="ml-auto p-2 text-[#94A3B8] hover:text-[#3D1C7A] transition-colors"
           >
             <LogOut className="w-4 h-4" />
           </button>

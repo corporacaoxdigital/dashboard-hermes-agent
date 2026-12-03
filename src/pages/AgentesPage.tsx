@@ -56,7 +56,7 @@ const companies = [
 
 const statusColors: Record<string, string> = {
   ready: 'bg-[#10B981]/20 text-[#10B981] border-[#10B981]/30',
-  verifying: 'bg-[#D2691E]/20 text-[#D2691E] border-[#D2691E]/30',
+  verifying: 'bg-[#3D1C7A]/20 text-[#3D1C7A] border-[#3D1C7A]/30',
   offline: 'bg-[#EF4444]/20 text-[#EF4444] border-[#EF4444]/30',
 };
 
@@ -70,13 +70,13 @@ export default function AgentesPage() {
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
         {companies.map((company) => (
-          <div key={company.slug} className="bg-[#1A1A2E] p-6 rounded-xl border border-[#1A1A2E]/50 hover:border-[#5F9EA0]/40 transition-all">
+          <div key={company.slug} className="bg-[#1A1A2E] p-6 rounded-xl border border-[#1A1A2E]/50 hover:border-[#D4A017]/40 transition-all">
             <div className="flex items-start justify-between mb-4">
               <div>
                 <h2 className="text-lg font-bold text-white">{company.name}</h2>
                 <p className="text-xs text-[#94A3B8]/70 uppercase tracking-wider">{company.role}</p>
               </div>
-              <span className="text-xs font-bold px-2 py-1 rounded bg-[#5F9EA0]/10 text-[#5F9EA0]">
+              <span className="text-xs font-bold px-2 py-1 rounded bg-[#D4A017]/10 text-[#D4A017]">
                 {company.agents.length} agentes
               </span>
             </div>
@@ -101,10 +101,10 @@ export default function AgentesPage() {
             </div>
 
             <div className="bg-[#0A0A0F] p-3 rounded-lg border border-[#1A1A2E]/30">
-              <h3 className="text-xs font-bold text-[#5F9EA0] uppercase mb-2">Skills</h3>
+              <h3 className="text-xs font-bold text-[#D4A017] uppercase mb-2">Skills</h3>
               <div className="flex flex-wrap gap-1">
                 {company.skills.map((skill) => (
-                  <span key={skill} className="px-2 py-1 text-xs bg-[#1A1A2E] border border-[#1A1A2E]/50 text-[#D3D3D3]/70 rounded">
+                  <span key={skill} className="px-2 py-1 text-xs bg-[#1A1A2E] border border-[#1A1A2E]/50 text-[#C0C0C0]/70 rounded">
                     {skill}
                   </span>
                 ))}
@@ -119,11 +119,11 @@ export default function AgentesPage() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           {[
             { label: 'Ativos', count: 2, color: 'text-[#10B981]' },
-            { label: 'Verificando', count: 3, color: 'text-[#D2691E]' },
+            { label: 'Verificando', count: 3, color: 'text-[#3D1C7A]' },
             { label: 'Offline', count: 0, color: 'text-[#EF4444]' },
-            { label: 'Total de Agentes', count: 5, color: 'text-[#5F9EA0]', big: true },
-            { label: 'Total de Skills', count: 497, color: 'text-[#FFD700]', big: true },
-            { label: 'Empresas', count: 6, color: 'text-[#D3D3D3]', big: true },
+            { label: 'Total de Agentes', count: 5, color: 'text-[#D4A017]', big: true },
+            { label: 'Total de Skills', count: 497, color: 'text-[#8A2BE2]', big: true },
+            { label: 'Empresas', count: 6, color: 'text-[#C0C0C0]', big: true },
           ].map((item) => (
             <div key={item.label} className="p-4 bg-[#0A0A0F] rounded-lg border border-[#1A1A2E]/30">
               <p className="text-xs text-[#94A3B8]/60 uppercase mb-1">{item.label}</p>

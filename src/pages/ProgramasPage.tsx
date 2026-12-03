@@ -1,15 +1,15 @@
 import { Terminal, Package, Database, Server, Cpu, Wifi } from 'lucide-react';
 
 const programs = [
-  { name: 'Node.js', version: 'v26.12.1', category: 'Runtime', status: 'Ativo', icon: Cpu, color: 'text-[#5F9EA0]' },
-  { name: 'Python', version: '3.14.9', category: 'Runtime', status: 'Ativo', icon: Terminal, color: 'text-[#D2691E]' },
-  { name: 'Docker', version: 'Engine', category: 'Container', status: 'Ativo', icon: Package, color: 'text-[#00008B]' },
-  { name: 'Docker Compose', version: 'v2', category: 'Container', status: 'Ativo', icon: Package, color: 'text-[#00008B]' },
-  { name: 'Hermes Agent', version: 'v0.23.1', category: 'Aplicação', status: 'Ativo', icon: Terminal, color: 'text-[#5F9EA0]' },
-  { name: 'Nginx', version: '1.25', category: 'Servidor', status: 'Ativo', icon: Server, color: 'text-[#D2691E]' },
-  { name: 'Traefik', version: 'v2', category: 'Proxy', status: 'Ativo', icon: Wifi, color: 'text-[#D2691E]' },
-  { name: 'PostgreSQL', version: '17', category: 'Banco de Dados', status: 'Ativo', icon: Database, color: 'text-[#00008B]' },
-  { name: 'Redis', version: '7', category: 'Cache', status: 'Ativo', icon: Database, color: 'text-[#FFD700]' },
+  { name: 'Node.js', version: 'v26.12.1', category: 'Runtime', status: 'Ativo', icon: Cpu, color: 'text-[#D4A017]' },
+  { name: 'Python', version: '3.14.9', category: 'Runtime', status: 'Ativo', icon: Terminal, color: 'text-[#3D1C7A]' },
+  { name: 'Docker', version: 'Engine', category: 'Container', status: 'Ativo', icon: Package, color: 'text-[#B8860B]' },
+  { name: 'Docker Compose', version: 'v2', category: 'Container', status: 'Ativo', icon: Package, color: 'text-[#B8860B]' },
+  { name: 'Hermes Agent', version: 'v0.23.1', category: 'Aplicação', status: 'Ativo', icon: Terminal, color: 'text-[#D4A017]' },
+  { name: 'Nginx', version: '1.25', category: 'Servidor', status: 'Ativo', icon: Server, color: 'text-[#3D1C7A]' },
+  { name: 'Traefik', version: 'v2', category: 'Proxy', status: 'Ativo', icon: Wifi, color: 'text-[#3D1C7A]' },
+  { name: 'PostgreSQL', version: '17', category: 'Banco de Dados', status: 'Ativo', icon: Database, color: 'text-[#B8860B]' },
+  { name: 'Redis', version: '7', category: 'Cache', status: 'Ativo', icon: Database, color: 'text-[#8A2BE2]' },
 ];
 
 const containers = [
@@ -39,7 +39,7 @@ export default function ProgramasPage() {
           {programs.map((prog) => (
             <div key={prog.name} className="bg-[#0A0A0F] p-4 rounded-lg border border-[#1A1A2E]/30">
               <div className="flex items-center gap-3 mb-2">
-                <div className={`w-8 h-8 rounded-lg ${prog.color.includes('#5F9EA0') ? 'bg-[#5F9EA0]' : prog.color.includes('#D2691E') ? 'bg-[#D2691E]' : 'bg-[#FFD700]'} flex items-center justify-center`}>
+                <div className={`w-8 h-8 rounded-lg ${prog.color.includes('#D4A017') ? 'bg-[#D4A017]' : prog.color.includes('#3D1C7A') ? 'bg-[#3D1C7A]' : 'bg-[#8A2BE2]'} flex items-center justify-center`}>
                   <prog.icon className="w-4 h-4" />
                 </div>
                 <span className={`text-xs font-bold ${prog.color}`}>{prog.status}</span>
@@ -94,11 +94,11 @@ export default function ProgramasPage() {
             </div>
             <div className="flex justify-between items-center py-2 border-t border-[#1A1A2E]/30 pt-4">
               <span className="text-sm text-[#94A3B8]">Uso de memória</span>
-              <span className="text-sm font-mono text-[#5F9EA0]">6.5 GB (43%)</span>
+              <span className="text-sm font-mono text-[#D4A017]">6.5 GB (43%)</span>
             </div>
             <div className="flex justify-between items-center py-2">
               <span className="text-sm text-[#94A3B8]">Uso de disco</span>
-              <span className="text-sm font-mono text-[#D2691E]">83 GB / 193 GB (43%)</span>
+              <span className="text-sm font-mono text-[#3D1C7A]">83 GB / 193 GB (43%)</span>
             </div>
             <div className="flex justify-between items-center py-2">
               <span className="text-sm text-[#94A3B8]">Uptime</span>

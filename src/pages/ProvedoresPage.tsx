@@ -11,7 +11,7 @@ const providers = [
     cost: 'Médio',
     latency: '~1.2s',
     icon: Monitor,
-    color: 'text-[#5F9EA0]',
+    color: 'text-[#D4A017]',
   },
   {
     name: 'NVIDIA Kimi',
@@ -23,7 +23,7 @@ const providers = [
     cost: 'Baixo',
     latency: '~0.8s',
     icon: Terminal,
-    color: 'text-[#D2691E]',
+    color: 'text-[#3D1C7A]',
   },
   {
     name: 'NVIDIA Nemotron VL',
@@ -55,7 +55,7 @@ export default function ProvedoresPage() {
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
         {providers.map((provider) => (
-          <div key={provider.name} className="bg-[#1A1A2E] p-6 rounded-xl border border-[#1A1A2E]/50 hover:border-[#5F9EA0]/40 transition-all">
+          <div key={provider.name} className="bg-[#1A1A2E] p-6 rounded-xl border border-[#1A1A2E]/50 hover:border-[#D4A017]/40 transition-all">
             <div className="flex items-start justify-between mb-4">
               <div className="flex items-center gap-2">
                 <div className={`w-10 h-10 rounded-xl bg-[${provider.color.replace('text-','')}]/10 flex items-center justify-center text-[${provider.color}]`}>
@@ -116,9 +116,9 @@ export default function ProvedoresPage() {
                   <td className="py-3 text-sm font-mono text-white">{model.name}</td>
                   <td className="py-3 text-sm text-[#94A3B8]">{model.provider}</td>
                   <td className="py-3 text-sm text-[#94A3B8]">{model.type}</td>
-                  <td className="py-3 text-sm font-mono text-[#D3D3D3]">{model.context}</td>
+                  <td className="py-3 text-sm font-mono text-[#C0C0C0]">{model.context}</td>
                   <td className="py-3 text-sm">
-                    <span className={`px-2 py-1 rounded text-xs font-bold ${model.status === 'Ativo' ? 'bg-[#10B981]/20 text-[#10B981] border-[#10B981]/30' : 'bg-[#D2691E]/20 text-[#D2691E] border-[#D2691E]/30'}`}>
+                    <span className={`px-2 py-1 rounded text-xs font-bold ${model.status === 'Ativo' ? 'bg-[#10B981]/20 text-[#10B981] border-[#10B981]/30' : 'bg-[#3D1C7A]/20 text-[#3D1C7A] border-[#3D1C7A]/30'}`}>
                       {model.status}
                     </span>
                   </td>
@@ -132,7 +132,7 @@ export default function ProvedoresPage() {
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         <div className="bg-[#1A1A2E] p-6 rounded-xl border border-[#1A1A2E]/50">
           <div className="flex items-center gap-3 mb-4">
-            <div className="w-10 h-10 rounded-xl bg-[#5F9EA0]/10 flex items-center justify-center text-[#5F9EA0]">
+            <div className="w-10 h-10 rounded-xl bg-[#D4A017]/10 flex items-center justify-center text-[#D4A017]">
               <Terminal className="w-5 h-5" />
             </div>
             <div>
@@ -141,7 +141,7 @@ export default function ProvedoresPage() {
             </div>
           </div>
           <div className="bg-[#0A0A0F] p-4 rounded-lg border border-[#1A1A2E]/30 overflow-x-auto">
-            <pre className="text-xs text-[#D3D3D3]/70 overflow-x-auto">
+            <pre className="text-xs text-[#C0C0C0]/70 overflow-x-auto">
 {`model:
   provider: openrouter
   default: deepseek/deepseek-v4-flash-0731
@@ -159,7 +159,7 @@ fallback_providers:
 
         <div className="bg-[#1A1A2E] p-6 rounded-xl border border-[#1A1A2E]/50">
           <div className="flex items-center gap-3 mb-4">
-            <div className="w-10 h-10 rounded-xl bg-[#D2691E]/10 flex items-center justify-center text-[#D2691E]">
+            <div className="w-10 h-10 rounded-xl bg-[#3D1C7A]/10 flex items-center justify-center text-[#3D1C7A]">
               <ShieldCheck className="w-5 h-5" />
             </div>
             <div>

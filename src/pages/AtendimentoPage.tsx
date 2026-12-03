@@ -5,15 +5,15 @@ const channels = [
   { name: 'Instagram', icon: Globe, color: 'text-[#E4405F]', status: 'Online', iconColor: 'bg-[#E4405F]/20' },
   { name: 'Facebook', icon: Globe, color: 'text-[#1877F2]', status: 'Online', iconColor: 'bg-[#1877F2]/20' },
   { name: 'Telegram', icon: Globe, color: 'text-[#0088CC]', status: 'Online', iconColor: 'bg-[#0088CC]/20' },
-  { name: 'E-mail', icon: Mail, color: 'text-[#5F9EA0]', status: 'Online', iconColor: 'bg-[#5F9EA0]/20' },
+  { name: 'E-mail', icon: Mail, color: 'text-[#D4A017]', status: 'Online', iconColor: 'bg-[#D4A017]/20' },
 ];
 
 const contactsBySubject = [
-  { subject: 'Suporte Técnico', count: 14, color: 'text-[#5F9EA0]' },
-  { subject: 'Vendas', count: 8, color: 'text-[#D2691E]' },
-  { subject: 'Financeiro', count: 5, color: 'text-[#FFD700]' },
-  { subject: 'Comercial', count: 6, color: 'text-[#D3D3D3]' },
-  { subject: 'Jurídico', count: 2, color: 'text-[#00008B]' },
+  { subject: 'Suporte Técnico', count: 14, color: 'text-[#D4A017]' },
+  { subject: 'Vendas', count: 8, color: 'text-[#3D1C7A]' },
+  { subject: 'Financeiro', count: 5, color: 'text-[#8A2BE2]' },
+  { subject: 'Comercial', count: 6, color: 'text-[#C0C0C0]' },
+  { subject: 'Jurídico', count: 2, color: 'text-[#B8860B]' },
   { subject: 'Geral', count: 3, color: 'text-[#94A3B8]' },
 ];
 
@@ -55,12 +55,12 @@ export default function AtendimentoPage() {
             {contactsBySubject.map((item) => (
               <div key={item.subject} className="flex items-center justify-between py-2 border-b border-[#1A1A2E]/30 last:border-0">
                 <div className="flex items-center gap-3">
-                  <div className={`w-2 h-2 rounded-full ${item.color.includes('#5F9EA0') ? 'bg-[#5F9EA0]' : item.color.includes('#D2691E') ? 'bg-[#D2691E]' : item.color.includes('#FFD700') ? 'bg-[#FFD700]' : 'bg-[#D3D3D3]'}`} />
+                  <div className={`w-2 h-2 rounded-full ${item.color.includes('#D4A017') ? 'bg-[#D4A017]' : item.color.includes('#3D1C7A') ? 'bg-[#3D1C7A]' : item.color.includes('#8A2BE2') ? 'bg-[#8A2BE2]' : 'bg-[#C0C0C0]'}`} />
                   <span className="text-sm text-white">{item.subject}</span>
                 </div>
                 <div className="flex items-center gap-2">
-                  <div className="w-24 bg-[#1A1A2E] rounded-full h-2 border border-[#5F9EA0]/30 overflow-hidden">
-                    <div className={`h-full bg-gradient-to-r from-[#5F9EA0] to-[#D2691E] w-[${Math.min((item.count / 14) * 100, 100)}%]`} />
+                  <div className="w-24 bg-[#1A1A2E] rounded-full h-2 border border-[#D4A017]/30 overflow-hidden">
+                    <div className={`h-full bg-gradient-to-r from-[#D4A017] to-[#3D1C7A] w-[${Math.min((item.count / 14) * 100, 100)}%]`} />
                   </div>
                   <span className={`text-xs font-bold ${item.color}`}>{item.count}</span>
                 </div>
@@ -81,7 +81,7 @@ export default function AtendimentoPage() {
               <div key={item.id} className="bg-[#0A0A0F] p-4 rounded-lg border border-[#1A1A2E]/30">
                 <div className="flex items-center justify-between mb-2">
                   <span className="text-sm font-bold text-white">#{item.id} — {item.client}</span>
-                  <span className={`text-xs font-bold px-2 py-0.5 rounded ${item.urgency === 'Crítica' ? 'bg-[#EF4444]/20 text-[#EF4444]' : item.urgency === 'Alta' ? 'bg-[#D2691E]/20 text-[#D2691E]' : 'bg-[#FFD700]/20 text-[#B45309]'}`}>
+                  <span className={`text-xs font-bold px-2 py-0.5 rounded ${item.urgency === 'Crítica' ? 'bg-[#EF4444]/20 text-[#EF4444]' : item.urgency === 'Alta' ? 'bg-[#3D1C7A]/20 text-[#3D1C7A]' : 'bg-[#8A2BE2]/20 text-[#B45309]'}`}>
                     {item.urgency}
                   </span>
                 </div>
@@ -100,9 +100,9 @@ export default function AtendimentoPage() {
         <h2 className="text-lg font-bold text-white mb-6">Resumo de Atendimento</h2>
         <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
           {[
-            { label: 'Total Contatos', value: '38', color: 'text-[#5F9EA0]' },
-            { label: 'Pendentes', value: '3', color: 'text-[#D2691E]' },
-            { label: 'Em Andamento', value: '1', color: 'text-[#FFD700]' },
+            { label: 'Total Contatos', value: '38', color: 'text-[#D4A017]' },
+            { label: 'Pendentes', value: '3', color: 'text-[#3D1C7A]' },
+            { label: 'Em Andamento', value: '1', color: 'text-[#8A2BE2]' },
             { label: 'Resolvidos Hoje', value: '24', color: 'text-[#10B981]' },
           ].map((item) => (
             <div key={item.label} className="bg-[#0A0A0F] p-4 rounded-lg border border-[#1A1A2E]/30 text-center">
