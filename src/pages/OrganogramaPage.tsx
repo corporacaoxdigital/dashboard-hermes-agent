@@ -33,7 +33,9 @@ const CLEVELS: CLevel[] = [
   { name: 'Warren', role: 'CFO — Financeiro', status: 'ready' },
   { name: 'AURA', role: 'Head CS — Customer Success', status: 'ready' },
   { name: 'Blackmore', role: 'Diretor CS — Customer Success', status: 'ready' },
-  { name: 'CTO', role: 'CTO — Tecnologia', status: 'ready' },
+  { name: 'Musk', role: 'CTO — Tecnologia', status: 'ready' },
+  { name: 'Galvin', role: 'C-Level — Estratégia', status: 'ready' },
+  { name: 'C-Level 8', role: 'C-Level — a definir', status: 'ready' },
 ];
 
 const EMPRESAS = [
@@ -45,7 +47,6 @@ const EMPRESAS = [
 ];
 
 const AGENTES_OPERACIONAIS: Agent[] = [
-  { name: 'Galvin', role: 'Agente CS', status: 'ready', company: 'CS' },
   { name: 'Chatwoot Manager', role: 'Agente CS', status: 'ready', company: 'CS' },
   { name: 'CRM Manager', role: 'Agente CS', status: 'ready', company: 'CS' },
   ...TIEXPRESS_AGENTS,
@@ -163,7 +164,7 @@ export default function OrganogramaPage() {
           <div className="flex items-center gap-2 p-2 bg-[#0A0A0F]/50 rounded">
             <div className="w-3 h-3 rounded-full bg-[#00008B]" />
             <span className="text-sm text-[#FFD700] font-bold">Nível 2</span>
-            <span className="text-sm text-[#94A3B8]">C-Levels do Hub (Wojcicki, Martinez, Warren, AURA, Blackmore)</span>
+            <span className="text-sm text-[#94A3B8]">8 C-Levels do Hub (Wojcicki CMO, Martinez CLO, Warren CFO, AURA Head CS, Blackmore Diretor CS, Musk CTO, Galvin, 1 a definir)</span>
           </div>
           <div className="flex items-center gap-2 p-2 bg-[#0A0A0F]/50 rounded">
             <div className="w-3 h-3 rounded-full bg-[#5F9EA0]" />
@@ -176,6 +177,9 @@ export default function OrganogramaPage() {
             <span className="text-sm text-[#94A3B8]">Agentes Operacionais por empresa</span>
           </div>
         </div>
+        <p className="text-sm text-[#94A3B8]/60 mt-4">
+          Total de C-Levels: 9 (incluindo Jobs como CEO de IA no Nível 1)
+        </p>
       </div>
     </div>
   );
