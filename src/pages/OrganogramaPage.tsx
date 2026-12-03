@@ -26,6 +26,12 @@ const ILUSION_AGENTS = [
 
 type CLevel = { name: string; role: string; status: string };
 type Agent = { name: string; role: string; status: string; company?: string };
+type Setor = {
+  name: string;
+  head: string;
+  color: string;
+  subsectors: string[];
+};
 
 const CLEVELS: CLevel[] = [
   { name: 'Wojcicki', role: 'CMO — Marketing', status: 'ready' },
@@ -36,6 +42,45 @@ const CLEVELS: CLevel[] = [
   { name: 'Galvin', role: 'C-Level — Estratégia', status: 'ready' },
   { name: 'C-Level 7', role: 'C-Level — a definir', status: 'ready' },
   { name: 'C-Level 8', role: 'C-Level — a definir', status: 'ready' },
+];
+
+const SETORES: Setor[] = [
+  {
+    name: 'Administrativo',
+    head: 'Warren (CFO)',
+    color: '#FFD700',
+    subsectors: ['Contábil', 'RH', 'Financeiro', 'Compras', 'Suprimentos', 'Auditoria'],
+  },
+  {
+    name: 'Engenharia',
+    head: 'Musk (CTO)',
+    color: '#5F9EA0',
+    subsectors: ['Projetos', 'Processos', 'Infraestrutura', 'DevOps', 'Arquitetura', 'Qualidade'],
+  },
+  {
+    name: 'Customer Success',
+    head: 'Blackmore (Diretor CS)',
+    color: '#D2691E',
+    subsectors: ['Experiência do Usuário', 'Atendimento', 'Suporte ao Cliente', 'Retenção', 'Onboarding', 'CSAT'],
+  },
+  {
+    name: 'Marketing & Comunicação',
+    head: 'Wojcicki (CMO)',
+    color: '#00008B',
+    subsectors: ['Marketing Digital', 'Comunicação Institucional', 'Conteúdo', 'Growth', 'Branding', 'Performance'],
+  },
+  {
+    name: 'Jurídico & Compliance',
+    head: 'Martinez (CLO)',
+    color: '#FFD700',
+    subsectors: ['Legal', 'Compliance', 'LGPD', 'Contratos', 'Regulatório', 'Governança'],
+  },
+  {
+    name: 'Estratégia',
+    head: 'Galvin',
+    color: '#5F9EA0',
+    subsectors: ['Estratégia Corporativa', 'Planejamento', 'Inovação', 'Parcerias', 'Novos Negócios', 'Inteligência'],
+  },
 ];
 
 const EMPRESAS = [
@@ -109,12 +154,43 @@ export default function OrganogramaPage() {
         </div>
       </div>
 
-      {/* NÍVEL 3 - EMPRESAS DO ECOSISTEMA */}
+      {/* NÍVEL 3 - SETORES COM HEAD */}
+      <div className="mb-12">
+        <div className="flex justify-center mb-6">
+          <div className="bg-[#1A1A2E] p-4 rounded-xl border border-[#1A1A2E]/50">
+            <div className="flex items-center gap-2">
+              <div className="w-2 h-2 rounded-full bg-[#FFD700]" />
+              <span className="text-xs font-bold uppercase tracking-wider text-[#FFD700]">NÍVEL 3 — SETORES DO HUB</span>
+            </div>
+          </div>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          {SETORES.map((setor) => (
+            <div key={setor.name} className="bg-[#1A1A2E] p-4 rounded-xl border border-[#1A1A2E]/50 hover:border-[#FFD700]/30 transition-all">
+              <div className="flex items-center gap-2 mb-3">
+                <div className={`w-3 h-3 rounded-full`} style={{ backgroundColor: setor.color }} />
+                <h4 className="text-sm font-bold text-white">{setor.name}</h4>
+              </div>
+              <p className="text-xs text-[#FFD700]/80 mb-3">Head: {setor.head}</p>
+              <div className="space-y-1">
+                {setor.subsectors.map((sub) => (
+                  <div key={sub} className="bg-[#0A0A0F] px-3 py-1.5 rounded text-xs text-[#94A3B8]/80 flex items-center gap-2">
+                    <div className="w-1.5 h-1.5 rounded-full bg-[#5F9EA0]/40" />
+                    {sub}
+                  </div>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      {/* NÍVEL 4 - EMPRESAS DO ECOSISTEMA */}
       <div className="flex justify-center mb-12">
         <div className="bg-[#1A1A2E] p-4 rounded-xl border border-[#1A1A2E]/50 max-w-3xl">
           <div className="flex items-center gap-2 mb-4">
             <div className="w-2 h-2 rounded-full bg-[#5F9EA0]" />
-            <span className="text-xs font-bold uppercase tracking-wider text-[#5F9EA0]">NÍVEL 3 — EMPRESAS DO HUB</span>
+            <span className="text-xs font-bold uppercase tracking-wider text-[#5F9EA0]">NÍVEL 4 — EMPRESAS DO HUB</span>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-center">
             {EMPRESAS.map((empresa) => (
@@ -127,11 +203,11 @@ export default function OrganogramaPage() {
         </div>
       </div>
 
-      {/* NÍVEL 4 - AGENTES OPERACIONAIS */}
+      {/* NÍVEL 5 - AGENTES OPERACIONAIS */}
       <div className="bg-[#1A1A2E] p-6 rounded-xl border border-[#1A1A2E]/50">
         <div className="flex items-center gap-2 mb-4">
           <div className="w-3 h-3 rounded-full bg-[#5F9EA0]" />
-          <h3 className="text-lg font-bold text-white">Agentes Operacionais por Empresa</h3>
+          <h3 className="text-lg font-bold text-white">NÍVEL 5 — Agentes Operacionais por Empresa</h3>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
           {AGENTES_OPERACIONAIS.map((agent) => (
@@ -165,16 +241,21 @@ export default function OrganogramaPage() {
           <div className="flex items-center gap-2 p-2 bg-[#0A0A0F]/50 rounded">
             <div className="w-3 h-3 rounded-full bg-[#00008B]" />
             <span className="text-sm text-[#FFD700] font-bold">Nível 2</span>
-              <span className="text-sm text-[#94A3B8]">8 C-Levels do Hub (Wojcicki CMO, Martinez CLO, Warren CFO, Blackmore Diretor CS, Musk CTO, Galvin Estratégia, +2 a definir)</span>
-            </div>
+            <span className="text-sm text-[#94A3B8]">8 C-Levels do Hub (Wojcicki CMO, Martinez CLO, Warren CFO, Blackmore Diretor CS, Musk CTO, Galvin Estratégia, +2 a definir)</span>
+          </div>
           <div className="flex items-center gap-2 p-2 bg-[#0A0A0F]/50 rounded">
-            <div className="w-3 h-3 rounded-full bg-[#5F9EA0]" />
-            <span className="text-sm text-[#5F9EA0] font-bold">Nível 3</span>
-            <span className="text-sm text-[#94A3B8]">Empresas (DevStore, TIExpress, Nexus, Neuraxis, Ilusion)</span>
+            <div className="w-3 h-3 rounded-full bg-[#FFD700]" />
+            <span className="text-sm text-[#FFD700] font-bold">Nível 3</span>
+            <span className="text-sm text-[#94A3B8]">6 Setores com Head (Administrativo, Engenharia, CS, Marketing, Jurídico, Estratégia)</span>
           </div>
           <div className="flex items-center gap-2 p-2 bg-[#0A0A0F]/50 rounded">
             <div className="w-3 h-3 rounded-full bg-[#5F9EA0]" />
-            <span className="text-sm text-[#10B981] font-bold">Nível 4</span>
+            <span className="text-sm text-[#5F9EA0] font-bold">Nível 4</span>
+            <span className="text-sm text-[#94A3B8]">Empresas (DevStore, TIExpress, Nexus, Neuraxis, Ilusion)</span>
+          </div>
+          <div className="flex items-center gap-2 p-2 bg-[#0A0A0F]/50 rounded">
+            <div className="w-3 h-3 rounded-full bg-[#10B981]" />
+            <span className="text-sm text-[#10B981] font-bold">Nível 5</span>
             <span className="text-sm text-[#94A3B8]">Agentes Operacionais por empresa</span>
           </div>
         </div>
