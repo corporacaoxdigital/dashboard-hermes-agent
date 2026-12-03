@@ -5,23 +5,23 @@ const TIEXPRESS_AGENTS = [
 ];
 
 const DEVSTORE_AGENTS = [
-  { name: 'Agente DevStore 1', role: 'Agente Operacional', status: 'ready', company: 'DevStore' },
-  { name: 'Agente DevStore 2', role: 'Agente Operacional', status: 'ready', company: 'DevStore' },
+  { name: 'Turing', role: 'Agente Operacional', status: 'ready', company: 'DevStore' },
+  { name: 'Lovelace', role: 'Agente Operacional', status: 'ready', company: 'DevStore' },
 ];
 
 const NEXUS_AGENTS = [
-  { name: 'Agente Nexus 1', role: 'Agente Segurança/ESG', status: 'ready', company: 'Nexus' },
-  { name: 'Agente Nexus 2', role: 'Agente Melhoria de Processos', status: 'ready', company: 'Nexus' },
+  { name: 'Knuth', role: 'Agente Segurança/ESG', status: 'ready', company: 'Nexus' },
+  { name: 'Dijkstra', role: 'Agente Melhoria de Processos', status: 'ready', company: 'Nexus' },
 ];
 
 const NEURAXIS_AGENTS = [
-  { name: 'Agente Neuraxis 1', role: 'Agente IA Produtos', status: 'ready', company: 'Neuraxis' },
-  { name: 'Agente Neuraxis 2', role: 'Agente IA Modelo', status: 'ready', company: 'Neuraxis' },
+  { name: 'McCarthy', role: 'Agente IA Produtos', status: 'ready', company: 'Neuraxis' },
+  { name: 'Hopper', role: 'Agente IA Modelo', status: 'ready', company: 'Neuraxis' },
 ];
 
 const ILUSION_AGENTS = [
-  { name: 'Agente Ilusion 1', role: 'Agente Comunicação', status: 'ready', company: 'Ilusion' },
-  { name: 'Agente Ilusion 2', role: 'Agente Streaming', status: 'ready', company: 'Ilusion' },
+  { name: 'Murrow', role: 'Agente Comunicação', status: 'ready', company: 'Ilusion' },
+  { name: 'Cronkite', role: 'Agente Streaming', status: 'ready', company: 'Ilusion' },
 ];
 
 type CLevel = { name: string; role: string; status: string };
@@ -35,13 +35,14 @@ type Setor = {
 
 const CLEVELS: CLevel[] = [
   { name: 'Wojcicki', role: 'CMO — Marketing', status: 'ready' },
-  { name: 'Martinez', role: 'CLO — Legal', status: 'ready' },
+  { name: 'Martinez', role: 'CLO — Jurídico / Compliance', status: 'ready' },
   { name: 'Warren', role: 'CFO — Financeiro', status: 'ready' },
   { name: 'Blackmore', role: 'Diretor CS — Customer Success', status: 'ready' },
-  { name: 'Musk', role: 'CTO — Tecnologia', status: 'ready' },
-  { name: 'Galvin', role: 'C-Level — Estratégia', status: 'ready' },
-  { name: 'C-Level 7', role: 'C-Level — a definir', status: 'ready' },
-  { name: 'C-Level 8', role: 'C-Level — a definir', status: 'ready' },
+  { name: 'Musk', role: 'CTO — Engenharia', status: 'ready' },
+  { name: 'Galvin', role: 'Processos / PMO', status: 'ready' },
+  { name: 'Jeff', role: 'COO — Operações', status: 'ready' },
+  { name: 'Belfort', role: 'CCO — Comercial', status: 'ready' },
+  { name: 'Grabiner', role: 'CHRO — RH / Pessoas', status: 'ready' },
 ];
 
 const SETORES: Setor[] = [
@@ -77,9 +78,27 @@ const SETORES: Setor[] = [
   },
   {
     name: 'Estratégia',
-    head: 'Galvin',
+    head: 'Galvin (Processos / PMO)',
     color: '#5F9EA0',
-    subsectors: ['Estratégia Corporativa', 'Planejamento', 'Inovação', 'Parcerias', 'Novos Negócios', 'Inteligência'],
+    subsectors: ['Estratégia Corporativa', 'Planejamento', 'Melhoria Contínua', 'Lean', 'Projetos'],
+  },
+  {
+    name: 'Operações',
+    head: 'Jeff (COO)',
+    color: '#D2691E',
+    subsectors: ['Entregas', 'SLAs', 'Logística', 'Produção', 'Operações'],
+  },
+  {
+    name: 'Comercial',
+    head: 'Belfort (CCO)',
+    color: '#00008B',
+    subsectors: ['Funil', 'Propostas', 'Follow-up', 'Vendas', 'CRM'],
+  },
+  {
+    name: 'RH / Pessoas',
+    head: 'Grabiner (CHRO)',
+    color: '#5F9EA0',
+    subsectors: ['Rotinas internas', 'Treinamento', 'Recrutamento', 'Cultura'],
   },
 ];
 
@@ -93,8 +112,8 @@ const EMPRESAS = [
 
 const AGENTES_OPERACIONAIS: Agent[] = [
   { name: 'AURA', role: 'Head CS — Customer Success', status: 'ready', company: 'CS' },
-  { name: 'Chatwoot Manager', role: 'Agente CS', status: 'ready', company: 'CS' },
-  { name: 'CRM Manager', role: 'Agente CS', status: 'ready', company: 'CS' },
+  { name: 'Luana', role: 'Agente CS — Chatwoot', status: 'ready', company: 'CS' },
+  { name: 'Rafael', role: 'Agente CS — CRM', status: 'ready', company: 'CS' },
   ...TIEXPRESS_AGENTS,
   ...DEVSTORE_AGENTS,
   ...NEXUS_AGENTS,
@@ -131,7 +150,7 @@ export default function OrganogramaPage() {
           </div>
           <h3 className="text-xl font-bold text-white">Jobs</h3>
           <p className="text-sm text-white/80 font-medium">CEO de IA — X Digital</p>
-          <p className="text-xs text-[#94A3B8]/60 mt-2">Todos os C-levels respondem a Jobs</p>
+          <p className="text-xs text-[#94A3B8]/60 mt-2">Coordena os 9 C-Levels, decide o que vai ao Conclave</p>
         </div>
       </div>
 
@@ -241,12 +260,12 @@ export default function OrganogramaPage() {
           <div className="flex items-center gap-2 p-2 bg-[#0A0A0F]/50 rounded">
             <div className="w-3 h-3 rounded-full bg-[#00008B]" />
             <span className="text-sm text-[#FFD700] font-bold">Nível 2</span>
-            <span className="text-sm text-[#94A3B8]">8 C-Levels do Hub (Wojcicki CMO, Martinez CLO, Warren CFO, Blackmore Diretor CS, Musk CTO, Galvin Estratégia, +2 a definir)</span>
+            <span className="text-sm text-[#94A3B8]">9 C-Levels do Hub (Jobs coordena os 9)</span>
           </div>
           <div className="flex items-center gap-2 p-2 bg-[#0A0A0F]/50 rounded">
             <div className="w-3 h-3 rounded-full bg-[#FFD700]" />
             <span className="text-sm text-[#FFD700] font-bold">Nível 3</span>
-            <span className="text-sm text-[#94A3B8]">6 Setores com Head (Administrativo, Engenharia, CS, Marketing, Jurídico, Estratégia)</span>
+            <span className="text-sm text-[#94A3B8]">9 Setores com Head (Administrativo, Engenharia, CS, Marketing, Jurídico, Estratégia, Operações, Comercial, RH/Pessoas)</span>
           </div>
           <div className="flex items-center gap-2 p-2 bg-[#0A0A0F]/50 rounded">
             <div className="w-3 h-3 rounded-full bg-[#5F9EA0]" />
@@ -259,9 +278,41 @@ export default function OrganogramaPage() {
             <span className="text-sm text-[#94A3B8]">Agentes Operacionais por empresa</span>
           </div>
         </div>
-        <p className="text-sm text-[#94A3B8]/60 mt-4">
-          Total de C-Levels: 9 (incluindo Jobs como CEO de IA no Nível 1)
-        </p>
+        <div className="mt-4 p-4 bg-[#1A1A2E]/50 border border-[#1A1A2E]/30 rounded-lg">
+          <h3 className="text-sm font-bold text-[#5F9EA0] mb-2">9 C-Levels do Hub (Nível 2)</h3>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+            <div className="bg-[#0A0A0F] p-2 rounded border border-[#1A1A2E]/30">
+              <span className="text-[#FFD700]">Jobs</span> — CEO de IA
+            </div>
+            <div className="bg-[#0A0A0F] p-2 rounded border border-[#1A1A2E]/30">
+              <span className="text-[#FFD700]">Warren</span> — CFO — Financeiro
+            </div>
+            <div className="bg-[#0A0A0F] p-2 rounded border border-[#1A1A2E]/30">
+              <span className="text-[#FFD700]">Galvin</span> — Processos / PMO
+            </div>
+            <div className="bg-[#0A0A0F] p-2 rounded border border-[#1A1A2E]/30">
+              <span className="text-[#FFD700]">Martinez</span> — CLO — Jurídico / Compliance
+            </div>
+            <div className="bg-[#0A0A0F] p-2 rounded border border-[#1A1A2E]/30">
+              <span className="text-[#FFD700]">Jeff</span> — COO — Operações
+            </div>
+            <div className="bg-[#0A0A0F] p-2 rounded border border-[#1A1A2E]/30">
+              <span className="text-[#FFD700]">Belfort</span> — CCO — Comercial
+            </div>
+            <div className="bg-[#0A0A0F] p-2 rounded border border-[#1A1A2E]/30">
+              <span className="text-[#FFD700]">Blackmore</span> — Diretor CS — Customer Success
+            </div>
+            <div className="bg-[#0A0A0F] p-2 rounded border border-[#1A1A2E]/30">
+              <span className="text-[#FFD700]">Grabiner</span> — CHRO — RH / Pessoas
+            </div>
+            <div className="bg-[#0A0A0F] p-2 rounded border border-[#1A1A2E]/30">
+              <span className="text-[#FFD700]">Wojcicki</span> — CMO — Marketing
+            </div>
+            <div className="bg-[#0A0A0F] p-2 rounded border border-[#1A1A2E]/30">
+              <span className="text-[#FFD700]">Musk</span> — CTO — Engenharia
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   );
