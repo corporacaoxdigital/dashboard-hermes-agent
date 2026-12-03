@@ -56,7 +56,19 @@ const SETORES: Setor[] = [
     name: 'Engenharia',
     head: 'Musk (CTO)',
     color: '#5F9EA0',
-    subsectors: ['Projetos', 'Processos', 'Infraestrutura', 'DevOps', 'Arquitetura', 'Qualidade'],
+    subsectors: ['Projetos', 'Processos', 'Infraestrutura', 'DevOps', 'Arquitetura'],
+  },
+  {
+    name: 'Qualidade & Testes',
+    head: 'Galvin (Processos / PMO)',
+    color: '#FFD700',
+    subsectors: ['Testes Automatizados', 'Testes Manuais', 'Garantia de Qualidade', 'Code Review', 'Cobertura de Código'],
+  },
+  {
+    name: 'Segurança da Informação',
+    head: 'Martinez (CLO)',
+    color: '#00008B',
+    subsectors: ['Cibersegurança', 'Proteção de Dados', 'Acessos', 'Auditoria de Segurança', 'Resposta a Incidentes'],
   },
   {
     name: 'Customer Success',
@@ -265,7 +277,7 @@ export default function OrganogramaPage() {
           <div className="flex items-center gap-2 p-2 bg-[#0A0A0F]/50 rounded">
             <div className="w-3 h-3 rounded-full bg-[#FFD700]" />
             <span className="text-sm text-[#FFD700] font-bold">Nível 3</span>
-            <span className="text-sm text-[#94A3B8]">9 Setores com Head (Administrativo, Engenharia, CS, Marketing, Jurídico, Estratégia, Operações, Comercial, RH/Pessoas)</span>
+            <span className="text-sm text-[#94A3B8]">11 Setores com Head (Administrativo, Engenharia, Qualidade, Segurança, CS, Marketing, Jurídico, Estratégia, Operações, Comercial, RH/Pessoas)</span>
           </div>
           <div className="flex items-center gap-2 p-2 bg-[#0A0A0F]/50 rounded">
             <div className="w-3 h-3 rounded-full bg-[#5F9EA0]" />
