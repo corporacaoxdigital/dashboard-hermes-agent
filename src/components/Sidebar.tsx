@@ -1,5 +1,7 @@
 import { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { Bot, Users, Settings, LogOut, Monitor, Network, HelpCircle } from 'lucide-react';
+import { useAuth } from '../context/AuthContext';
 
 const navItems = [
   { key: 'dashboard', label: 'Visão Geral', icon: Monitor },
@@ -12,8 +14,15 @@ const navItems = [
 
 export function Sidebar({ user }: { user: { name: string; role: string } }) {
   const [activePage, setActivePage] = useState<'dashboard' | 'agentes' | 'organograma' | 'provedores' | 'atendimento' | 'programas'>('dashboard');
+  const navigate = useNavigate();
+  const { logout } = useAuth();
   const userName = user.name;
   const userRole = user.role;
+
+  const handleNavClick = (key: string) => {
+    setActivePage(key as any);
+    navigate(`/${key}`, { replace: true });
+  };
 
   return (
     <aside className="w-72 bg-[#0A0A0F] text-white flex flex-col border-r border-[#1A1A2E] shrink-0">
@@ -32,7 +41,7 @@ export function Sidebar({ user }: { user: { name: string; role: string } }) {
           </svg>
         </div>
         <div>
-          <h1 className="text-xl font-bold text-white tracking-tight text-shadow">X Digital</h1>
+          <h1 className="text-xl font-bold text-white tracking-tight">X Digital</h1>
           <p className="text-xs text-[#5F9EA0]/70 uppercase tracking-wider">Hermes Agent</p>
         </div>
       </div>
@@ -43,7 +52,7 @@ export function Sidebar({ user }: { user: { name: string; role: string } }) {
           return (
             <button
               key={item.key}
-              onClick={() => setActivePage(item.key as any)}
+              onClick={() => handleNavClick(item.key)}
               className={`w-full flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium transition-all ${
                 isActive
                   ? 'bg-[#5F9EA0]/20 text-[#5F9EA0] border border-[#5F9EA0]/50 shadow-[0_0_10px_rgba(95,158,160,0.2)]'
@@ -65,7 +74,10 @@ export function Sidebar({ user }: { user: { name: string; role: string } }) {
             <p className="text-sm font-semibold text-white">{userName}</p>
             <p className="text-xs text-[#5F9EA0]">{userRole}</p>
           </div>
-          <button className="ml-auto p-2 text-[#94A3B8] hover:text-white transition-colors">
+          <button
+            onClick={() => logout()}
+            className="ml-auto p-2 text-[#94A3B8] hover:text-[#D2691E] transition-colors"
+          >
             <LogOut className="w-4 h-4" />
           </button>
         </div>
